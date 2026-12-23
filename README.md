@@ -6,8 +6,8 @@ Backend engineer building practical tools, exploring pragmatic software engineer
 
 ### Highlights
 
-- 📝 **[学习不饱和 (xilou.site)](https://www.xilou.site)** — Personal blog on reflections, notes, and growth
-- 🤖 **[llm_agents_md](https://github.com/xilou31/llm_agents_md)** — Global `AGENTS.md` engineering rules for LLM coding agents
+- 📝 **[学习不饱和 (xilou.dev)](https://www.xilou.dev)** — Personal blog on reflections, notes, and growth
+- 🤖 **[agent-rules](https://github.com/xilou31/agent-rules)** — Global `AGENTS.md` rules and companion skills for AI coding agents
 - 🎨 **[alto](https://github.com/xilou31/alto)** — Minimalist Chinese-localized Ghost theme powering my blog
 
 ### Tech & Interests
@@ -18,5 +18,5 @@ Backend engineer building practical tools, exploring pragmatic software engineer
 
 ### Contact
 
-- **Blog**: [www.xilou.site](https://www.xilou.site)
+- **Blog**: [www.xilou.dev](https://www.xilou.dev)
 - **Email**: [xilou31@gmail.com](mailto:xilou31@gmail.com)
